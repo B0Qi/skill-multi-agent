@@ -162,7 +162,7 @@ codex exec -C ../<project>-codex --skip-git-repo-check \
   "<task package prompt>" 2>/dev/null
 
 # Gemini (no -C flag, use subshell cd)
-(cd ../<project>-gemini && gemini -m gemini-2.5-pro \
+(cd ../<project>-gemini && gemini -m gemini-3-pro-preview \
   --approval-mode auto_edit -y \
   -p "<task package prompt>" 2>/dev/null)
 ```
